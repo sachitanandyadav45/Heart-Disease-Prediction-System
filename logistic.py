@@ -1,14 +1,10 @@
-import pandas as pd
-from model import cardioPredict
-import matplotlib.pyplot as plt
-import seaborn as sns
 import streamlit as st
 import requests
 
 
 #feature, target, scaler, model, Y_pred, cr, cm = cardioPredict()
 
-API_URL='http://127.0.0.1:8000/predict-cardio'
+API_URL='https://heart-disease-prediction-system-jzzt.onrender.com/predict-cardio'
 
 st.header('Cardiovascular Disease Prediction')
 st.subheader('Using Logistic Regression')
